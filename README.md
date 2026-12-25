@@ -1,3 +1,74 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# InstantID Fast: Early SECourses App With xFormers and LCM
+
+**February 2024 snapshot of the SECourses InstantID web app, with xFormers attention, CPU offload and an LCM fast mode for zero-shot face transfer in SDXL.**
+
+<a href="https://www.patreon.com/posts/118469722"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="InstantID Gradio App: 1-Click Face Transfer With Xinsir ControlNet"></a>
+<a href="https://furkangozukara.com/apps/instantid-gradio-app-1-click-face-transfer-with-xinsir-controlnet/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=8Qf4x3-DFf4"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **This copy is made for SECourses Patreon members.** Get the 1-click installer, the files and every update from this Patreon post: **[InstantID Gradio App: 1-Click Face Transfer With Xinsir ControlNet](https://www.patreon.com/posts/118469722)**
+>
+> Not a member, or have a question about the SECourses files? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [InstantID/InstantID](https://github.com/InstantID/InstantID)
+
+InstantID puts a face from one photo into new SDXL pictures without training. This repository is a snapshot from February 2024, when SECourses made its first faster web app for the original [InstantID project](https://github.com/InstantID/InstantID). It has a simple interface and one with several ControlNets.
+
+Development moved to our main [InstantID repository](https://github.com/FurkanGozukara/InstantID), which has better ControlNet models, LoRA support and block swap. The Patreon post above always has the installer of that current version, so start there for a new install.
+
+## What you get
+
+- `web-ui.py`: one face photo, one optional pose photo and a style
+- `web-ui-multicontrolnet.py`: pose, canny and depth control with separate strengths
+- xFormers attention and CPU offload in both apps
+- Fast mode with LCM, which needs fewer steps for some loss in quality
+- Your own SDXL models from a models folder
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=8Qf4x3-DFf4"><img src="https://img.youtube.com/vi/8Qf4x3-DFf4/maxresdefault.jpg" width="100%" alt="No GPU? Run Automatic1111 and Every ControlNet Model on a Cheap RunPod Cloud GPU (2024)"></a><br><a href="https://www.youtube.com/watch?v=8Qf4x3-DFf4"><b>No GPU? Run Automatic1111 and Every ControlNet Model on a Cheap RunPod Cloud GPU (2024)</b></a><br><a href="https://furkangozukara.com/videos/no-gpu-run-automatic1111-and-every-controlnet-model-on-a-cheap-runpod/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+## 📖 Guides on furkangozukara.com
+
+- [InstantID Gradio App: 1-Click Face Transfer With Xinsir ControlNet](https://furkangozukara.com/apps/instantid-gradio-app-1-click-face-transfer-with-xinsir-controlnet/): InstantID Gradio app transfers a face from one photo into new SDXL images with Xinsir ControlNet; block swap lowers 1280x1280 runs to 8.25 GB VRAM.
+- [AI Image Generation and Editing Apps](https://furkangozukara.com/topics/ai-image/): Text-to-image and image editing apps and guides: Qwen Image, FLUX, HiDream, SANA, Forge, Automatic1111, InstantID, IC-Light, background removal and more.
+- [Face Swap, Deepfake and Talking Avatar Apps](https://furkangozukara.com/topics/face-swap/): FaceFusion, VisoMaster, Rope, Roop Unleashed, Deep Live Cam, LivePortrait, FantasyTalking and other face and portrait apps with 1-click installers.
+- [Best Local AI Image Model 2026: 6 Tested on Text, Edits and VRAM](https://furkangozukara.com/guides/best-local-ai-image-model/): Six open image models on 11 poster and photo-edit jobs: seconds, peaks, text errors, side-by-side outputs, a pick per GPU from 8 to 32 GB, free ComfyUI steps.
+
+## 🧩 Related SECourses apps and posts
+
+- **[IP-Adapter-FaceID-PlusV2: 0-Shot Face Transfer Auto Installer & App](https://www.patreon.com/posts/95759342)**: IP-Adapter-FaceID-PlusV2 Gradio app puts a face into new SD 1.5 and SDXL images with no training, and caches face embeddings for faster generation. ([guide](https://furkangozukara.com/apps/ip-adapter-faceid-plusv2-0-shot-face-transfer-auto-installer-app/))
+- **[Tencent InstantCharacter App: 1-Click Install for Windows & Cloud](https://www.patreon.com/posts/126995127)**: Tencent InstantCharacter Gradio app, fixed and improved over the official repo, puts a reference character into new FLUX images using about 22 GB VRAM. ([guide](https://furkangozukara.com/apps/tencent-instantcharacter-app-1-click-install-for-windows-cloud/))
+
+## ❓ Questions and answers
+
+**Which SECourses InstantID version should I install?**
+
+The current one from the [InstantID post on Patreon](https://www.patreon.com/posts/118469722). This repository stays online as history.
+
+**How can I make InstantID faster?**
+
+Turn on LCM for quick previews, keep the image size near 1024 pixels and use xFormers. Turn LCM off for final pictures.
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+<!-- SECOURSES:END -->
+
 <div align="center">
 <h1>InstantID: Zero-shot Identity-Preserving Generation in Seconds</h1>
 
